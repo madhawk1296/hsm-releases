@@ -1,0 +1,16 @@
+{
+  "name": "exopack",
+  "description": "Exopack for Claude Code",
+  "owner": {
+    "name": "Exopack",
+    "url": "https://exopack.dev"
+  },
+  "plugins": [
+    {
+      "name": "exopack",
+      "source": "./claude-plugin",
+      "description": "Lets Claude see the web pages it builds. Installs the Exopack CLI in cloud sessions and teaches the page and Figma workflows.",
+      "category": "development"
+    }
+  ]
+}

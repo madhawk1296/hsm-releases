@@ -1,0 +1,15 @@
+{
+  "name": "exopack",
+  "displayName": "Exopack",
+  "version": "0.1.0",
+  "description": "Lets Claude see the web pages it builds: screenshots, layout, motion and design numbers. Installs the Exopack CLI in Claude Code cloud sessions and teaches the page and Figma workflows. Unlocks through the Exopack connector (https://exopack.dev/mcp).",
+  "author": {
+    "name": "Exopack",
+    "url": "https://exopack.dev"
+  },
+  "homepage": "https://exopack.dev/cloud.md",
+  "keywords": ["screenshot", "browser", "figma", "frontend", "design"],
+  "network": {
+    "hosts": ["github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com", "exopack.dev", "lmtfvzqbdzgtmtejbldd.supabase.co"]
+  }
+}
